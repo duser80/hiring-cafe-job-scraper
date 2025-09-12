@@ -1,3 +1,5 @@
+import utils.transport
+import utils.session
 import json
 import pandas as pd
 from bs4 import BeautifulSoup
